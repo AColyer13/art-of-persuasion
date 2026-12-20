@@ -1,0 +1,5 @@
+# Technical Proofs
+
+[[aristotle-rhetoric]] 1.2.3, Bekker 1356a1: the proofs furnished through speech are three, in the speaker’s character, in disposing the hearer, and in the speech itself by showing or seeming to show. F006 stays DROP. Section 1.2.7 lists syllogizing, character, and emotion, and still does not name a coordinate logos.
+
+Scope: Aristotle's three kinds of proof at 1356a
