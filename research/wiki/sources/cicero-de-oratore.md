@@ -8,7 +8,7 @@ Remote primary, not a local raw file: https://latin.packhum.org/loc/474/37/4/362
 
 The person worthy of the name orator, at 1.64, speaks with judgment, arrangement, ornament, memory, and dignity of delivery on whatever matter must be set out in speech.
 
-Related: [[orator]], [[rhetoric-definition]], [[cicero]].
+Related: [[orator]], [[rhetoric-definition]], [[wording-and-delivery]], [[cicero]].
 
 ## Verified Facts & Numbers
 
@@ -47,9 +47,15 @@ The reopen confirms F009 and F010. Both stay DROP.
 - De Oratore 1.162 is not the definition. Scaevola tells Cotta to ask Crassus to bring his stored ornaments into the light and set each in its place, as one would ask the owner of a house full of ornaments. Sections 160–165 were read. The definition sentence is not among them. Remote: http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0120%3Abook%3D1%3Asection%3D162
 - De Oratore 1.64 does not name the five canons with the nouns inventio, dispositio, elocutio, memoria, and actio. The sentence uses prudenter, composite, ornate, memoriter, and actionis dignitate. The form actionis is in the sentence. The five-noun list is not. Sections 55–69, read with 1.64, do not contain that noun list either.
 
+## Reopened for wording and delivery
+
+De Oratore 3.213 was opened in Wilkins 1902 for [[wording-and-delivery]]. Local raw: missing. No English edition was opened for this sentence.
+
+- **KEEP** — De Oratore 3.213. Wilkins: Sed haec omnia perinde sunt, ut aguntur. Actio, inquam, in dicendo una dominatur; sine hac summus orator esse in numero nullo potest, mediocris hac instructus summos saepe superare. Huic primas dedisse Demosthenes dicitur, cum rogaretur, quid in dicendo esset primum; huic secundas, huic tertias. The Aeschines anecdote follows: the same speech would be a different thing if the speaker changed. Remote: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0120%3Abook%3D3%3Asection%3D213
+
 ## Next Open Hypothesis
 
-A local Wilkins file is still not in `raw/`. An English edition was not opened. Quintilian and both Plato dialogues were not this batch. Later books of De Oratore were not read, so this page does not say the five nouns are absent from the whole work.
+A local Wilkins file is still not in `raw/`. An English edition was not opened. Book 3 outside 3.213 was not read. This page still does not say the five nouns are absent from the whole work.
 
 ## Adversarial check
 

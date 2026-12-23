@@ -4,4 +4,6 @@
 
 [[cicero-de-oratore]] 1.64 was reopened in Wilkins 1902. The orator worthy of the name speaks with judgment, arrangement, ornament, memory, and dignity of delivery. That sentence does not use the five canon nouns. [[quintilian-institutio]] 2.15.34 was reopened: rhetoric is the science of speaking well, not the power of persuading. [[plato-gorgias]] was reopened: at 453a Gorgias accepts “producer of persuasion”; at 462b–463b Socrates calls what he means by rhetoric an empeiria and a portion of flattery, and says he does not know whether that is Gorgias’ practice. [[plato-phaedrus]] 261a asks whether rhetoric as a whole would be a τέχνη of ψυχαγωγία, and Phaedrus does not fully accept that. 270b requires analysis of the soul if the proceeding is to be art rather than τριβή and ἐμπειρία. Synthesis: [[rhetoric-definitions]].
 
+Style and delivery as distinct from the proofs are on [[wording-and-delivery]].
+
 Scope: What the classical texts call rhetoric or the orator

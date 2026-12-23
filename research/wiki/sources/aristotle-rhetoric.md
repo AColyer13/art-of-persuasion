@@ -8,7 +8,7 @@ Remote primary, not a local raw file: http://www.perseus.tufts.edu/hopper/text?d
 
 Rhetoric is a capacity to see the available means of persuasion in each case, not a promise that persuasion will succeed. The proofs supplied through speech are three, and the enthymeme is separately called the most authoritative proof.
 
-Related: [[rhetoric-definition]], [[technical-proofs]], [[enthymeme]], [[aristotle]].
+Related: [[rhetoric-definition]], [[technical-proofs]], [[enthymeme]], [[wording-and-delivery]], [[aristotle]].
 
 ## Verified Facts & Numbers
 
@@ -72,9 +72,17 @@ The reopen confirms the three legacy drops for this stretch of text. F045, F006,
 - Rhetoric 1.2.3–1.2.7 does not introduce a matched triad of technical names, ethos, pathos, and logos. ἦθος and πάθος are used. The third kind is ἐν αὐτῷ τῷ λόγῳ, “in the speech itself.” The opening τῶν διὰ τοῦ λόγου names the medium of all three proofs. Section 1.2.7 then lists the capacities as syllogizing, studying characters and virtues, and thirdly the emotions. That list still does not name logos as a third art beside ethos and pathos.
 - Character is not unconditionally the strongest proof. 1.2.4 is hedged by σχεδὸν ὡς εἰπεῖν, and 1.1.11 gives the same superlative, also hedged, to the enthymeme.
 
+## Reopened for wording and delivery
+
+Book 1 chapter 3 and Book 3 chapter 1 were opened on Perseus for [[wording-and-delivery]]. Local raw: missing.
+
+- **KEEP** — Rhetoric 1.3.1–5, Ross Greek. The kinds of rhetoric are three: συμβουλευτικόν, δικανικόν, ἐπιδεικτικόν. Forensic speech is accusation or defense. The hearer of forensic speech is a judge of past acts. The end of forensic speakers is the just and the unjust.
+- **KEEP** — Rhetoric 3.1.2, Ross: οὐ γὰρ ἀπόχρη τὸ ἔχειν ἃ δεῖ λέγειν, ἀλλ᾽ ἀνάγκη καὶ ταῦτα ὡς δεῖ εἰπεῖν, καὶ συμβάλλεται πολλὰ πρὸς τὸ φανῆναι ποιόν τινα τὸν λόγον. Freese: it is not sufficient to know what one ought to say, but one must also know how to say it.
+- **KEEP** — Rhetoric 3.1.3–5. Delivery, ὑπόκρισις, is a matter of voice: volume, pitch, and rhythm. Aristotle calls it of the greatest importance, and also vulgar, necessary because of the corruption of the hearer. Remote Greek: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0059%3Abook%3D3%3Achapter%3D1
+
 ## Next Open Hypothesis
 
-A local Ross or Freese file is still not in `raw/`. Cicero, Quintilian, and Plato were not reopened in this batch. Later books of the Rhetoric were not read, so this page does not say the triad slogan is absent from the whole treatise.
+A local Ross or Freese file is still not in `raw/`. Book 3 chapters after 3.1 were not read in full. This page still does not say the triad slogan is absent from the whole treatise.
 
 ## Adversarial check
 
