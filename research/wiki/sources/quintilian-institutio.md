@@ -8,7 +8,7 @@ Remote primary, not a local raw file: https://www.perseus.tufts.edu/hopper/text?
 
 Quintilian adopts rhetoric as the science of speaking well and withholds the name of orator from a bad man. The four-word Cato formula is quoted at 12.1.1, not in 2.15.
 
-Related: [[rhetoric-definition]], [[orator]], [[quintilian]], [[marcus-cato]].
+Related: [[rhetoric-definition]], [[orator]], [[wording-and-delivery]], [[quintilian]], [[marcus-cato]].
 
 ## Verified Facts & Numbers
 
@@ -61,9 +61,16 @@ The reopen confirms F016 and F017. Both stay DROP.
 - Quintilian does not define rhetoric as the power of persuading. At 2.15.3 the Latin calls rhetoricen esse vim persuadendi the frequentissimus finis, a common definition, available to a bad man. At 2.15.11 he says persuasion by speaking is also done by harlots, flatterers, and seducers, and that the orator does not always persuade. At 2.15.13 he reports Aristotle as “rhetorice est vis inveniendi omnia in oratione persuasibilia” and criticizes that report for covering only invention. That Latin sentence is Quintilian’s citation. It is not the Ross wording kept on [[aristotle-rhetoric]]. The definition he adopts is bene dicendi scientiam.
 - The four-word formula vir bonus dicendi peritus is not the definition given in 2.15. It is quoted at 12.1.1 and attributed to Marcus Cato. The only Cato in 2.15 is a speech about Servius Galba, used as evidence that pity and the sight of a person can sway a verdict. 2.15.34’s own definition is the science of speaking well.
 
+## Reopened for wording and delivery
+
+Institutio 11.3 was opened for [[wording-and-delivery]]. Latin: Perseus. English: Butler 1920 at LacusCurtius. Local raw: missing.
+
+- **KEEP** — Institutio 11.3.1–2. Latin: pronuntiatio a plerisque actio dicitur. 11.3.2: neque enim tam refert, qualia sint, quae intra nosmet ipsos composuimus, quam quo modo efferantur; nam ita quisque, ut audit, movetur. Butler 11.3.2: the nature of the speech composed in the mind is not so important as the manner in which it is produced. Butler 11.3.5: a mediocre speech supported by delivery will be more impressive than the best speech without it. Remote Latin: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0068%3Abook%3D11%3Achapter%3D3
+- **KEEP** — Institutio 11.3.52. Butler: speech must be ready, but not precipitate, under control, but not slow. Excessive speed clips words; excessive slowness looks unready.
+
 ## Next Open Hypothesis
 
-A local Butler or Latin file is still not in `raw/`. The Latin Library names no editor for Book 12. Plato’s Gorgias and Phaedrus were not this batch. Chapters after 12.1.45 were not read.
+A local Butler or Latin file is still not in `raw/`. The Latin Library names no editor for Book 12. Book 11 outside 11.3 was not read.
 
 ## Adversarial check
 

@@ -6,4 +6,6 @@ Donald Rugg, “Experiments in Wording Questions: II,” Public Opinion Quarterl
 
 Secondary pages opened this session disagree with any single inherited pair of percentages. Bregje Holleman, Quality and Quantity 40 (2006), Table I, prints a table she attributes to Rugg: yes forbid 54%, no not forbid 46%, yes allow 25%, no not allow 75%. A CBS News retelling prints 75% “not allow” and 54% “forbid.” Those are Holleman’s and CBS’s sentences, not Rugg’s page. The 62% and 46% pair named in the prior gap note was not re-extracted from Rugg either.
 
+Lawyerly wording that stays technically true while steering the listener is a different topic: [[wording-and-delivery]].
+
 Scope: Many Labs 1 replication of Rugg-style question wording. Rugg’s own counts remain UNVERIFIED.

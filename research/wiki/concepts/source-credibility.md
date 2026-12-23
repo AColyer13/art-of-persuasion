@@ -4,4 +4,6 @@
 
 [[hovland-lumsdaine-sheffield-1949]], Chapter 7, pages 182–184: The Battle of Britain was measured at five days and at nine weeks, on different men. Fact-quiz retention was about 50 percent. The mean change in opinion effects from the short test to the long test was +1.9 percentage points. Table 3, page 190: after-only items rose from 6.2 percent to 12.5 percent; before-after items were 9.9 and 9.7. Chapter 2, page 28, calls that short test about one week, just under a week, with an intervening weekend. The two descriptions stay. The one-week item percentages are on [[battle-of-britain]].
 
+Speech rate as a credibility cue, and stated confidence as a cue to knowledge, are on [[wording-and-delivery]].
+
 Scope: Hovland and Weiss immediate and delayed opinion, and the 1949 film comparison they cite.
